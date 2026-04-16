@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CuddleMonster - Weird-looking. Warm-hearted.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --yellow: #FFD700; --purple: #4B0082; --light-purple: #E6E6FA; --dark-gray: #333; }
+        body { font-family: 'Quicksand', sans-serif; margin: 0; padding: 0; background-color: var(--light-purple); color: var(--dark-gray); }
+        header { background-color: var(--purple); color: var(--yellow); padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        header h1 { font-family: 'Fredoka One', cursive; margin: 0; font-size: 2.5rem; letter-spacing: 2px; }
+        nav a { color: var(--yellow); text-decoration: none; margin-left: 20px; font-weight: bold; font-size: 1.1rem; }
+        .hero { background-color: var(--yellow); padding: 80px 20px; text-align: center; color: var(--purple); border-bottom: 10px dashed var(--purple); }
+        .hero h2 { font-family: 'Fredoka One', cursive; font-size: 3.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.5rem; font-weight: bold; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .product-card { background: white; border: 4px solid var(--purple); border-radius: 20px; overflow: hidden; transition: transform 0.3s ease; display: flex; flex-direction: column; }
+        .product-card:hover { transform: translateY(-10px) rotate(2deg); }
+        .product-image { width: 100%; height: 300px; object-fit: cover; border-bottom: 4px solid var(--purple); }
+        .product-info { padding: 20px; flex-grow: 1; }
+        .product-info h3 { font-family: 'Fredoka One', cursive; margin: 0 0 10px 0; color: var(--purple); }
+        .product-price { font-size: 1.5rem; font-weight: bold; color: var(--purple); margin-bottom: 10px; }
+        .product-tag { background: var(--yellow); color: var(--purple); display: inline-block; padding: 5px 10px; border-radius: 10px; font-size: 0.9rem; margin-bottom: 10px; font-style: italic; }
+        .add-to-cart { display: block; width: 100%; background: var(--purple); color: var(--yellow); text-align: center; padding: 15px; text-decoration: none; font-weight: bold; border: none; cursor: pointer; font-size: 1.1rem; }
+        .about-us { background: white; padding: 60px 40px; border-radius: 30px; border: 6px solid var(--yellow); margin-top: 60px; text-align: center; }
+        .about-us h2 { font-family: 'Fredoka One', cursive; color: var(--purple); font-size: 2.5rem; }
+        .contact-form { background: var(--purple); color: var(--yellow); padding: 60px 40px; border-radius: 30px; margin-top: 60px; }
+        .contact-form form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+        .contact-form input, .contact-form textarea { padding: 15px; border-radius: 10px; border: none; font-size: 1rem; }
+        .contact-form button { background: var(--yellow); color: var(--purple); border: none; padding: 15px; border-radius: 10px; font-weight: bold; cursor: pointer; }
+        footer { text-align: center; padding: 40px; color: var(--purple); font-weight: bold; }
+    </style>
+</head>
+<body>
+<header><h1>CuddleMonster</h1><nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<section class="hero"><h2>Weird-looking. Warm-hearted.</h2><p>These funny-ugly monsters will ruin your life and warm your heart.</p></section>
+<div class="container" id="shop"><div class="product-grid">
+    <div class="product-card"><img src="https://sc02.alicdn.com/kf/A092eacc4ce1d4362b29c657e1ada6165C.png" class="product-image"><div class="product-info"><h3>Grumble</h3><div class="product-tag">Hobby: Stealing snacks</div><p>A lumpy green monster with one giant eye. Mischievous but huggable.</p><div class="product-price">$24.99</div></div><button class="add-to-cart" onclick="alert('Added to cart!')">Add to Cart</button></div>
+    <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ab1b61ebbc6994670b54bac30f0cb0027w.png" class="product-image"><div class="product-info"><h3>Snorey</h3><div class="product-tag">Status: Energy saving mode</div><p>A sleepy blue blob with a long tongue. Great at moral support.</p><div class="product-price">$29.99</div></div><button class="add-to-cart" onclick="alert('Added to cart!')">Add to Cart</button></div>
+    <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ad6c260df56ee4d2f904fb70c305d4a16K.png" class="product-image"><div class="product-info"><h3>Toothless Tim</h3><div class="product-tag">Personality: Sensitive crier</div><p>Tim has one tooth and a lot of feelings. Very soft-hearted.</p><div class="product-price">$19.99</div></div><button class="add-to-cart" onclick="alert('Added to cart!')">Add to Cart</button></div>
+</div>
+<section class="about-us" id="about"><h2>Why Ugly-Cute?</h2><p>Because perfection is boring! Our monsters are designed to be quirky and comforting.</p></section>
+<section class="contact-form" id="contact"><h2>Adopt a Monster</h2><form onsubmit="event.preventDefault(); alert('Message sent to the monsters!'); this.reset();"><input type="text" placeholder="Your Name" required><input type="email" placeholder="Your Email" required><textarea rows="5" placeholder="Which monster is calling you?" required></textarea><button type="submit">Send Message</button></form></section>
+</div>
+<footer>&copy; 2026 CuddleMonster Co. | Stay Weird.</footer>
+</body>
+</html>
