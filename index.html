@@ -27,23 +27,38 @@
         .about-us { background: white; padding: 60px 40px; border-radius: 30px; border: 6px solid var(--yellow); margin-top: 60px; text-align: center; }
         .about-us h2 { font-family: 'Fredoka One', cursive; color: var(--purple); font-size: 2.5rem; }
         .contact-form { background: var(--purple); color: var(--yellow); padding: 60px 40px; border-radius: 30px; margin-top: 60px; }
+        .contact-form h2 { font-family: 'Fredoka One', cursive; text-align: center; font-size: 2.5rem; margin-bottom: 30px;}
         .contact-form form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
-        .contact-form input, .contact-form textarea { padding: 15px; border-radius: 10px; border: none; font-size: 1rem; }
-        .contact-form button { background: var(--yellow); color: var(--purple); border: none; padding: 15px; border-radius: 10px; font-weight: bold; cursor: pointer; }
+        .contact-form input, .contact-form textarea { padding: 15px; border-radius: 10px; border: none; font-family: 'Quicksand', sans-serif; font-size: 1rem; }
+        .contact-form button { background: var(--yellow); color: var(--purple); border: none; padding: 15px; border-radius: 10px; font-weight: bold; font-size: 1.2rem; cursor: pointer; }
         footer { text-align: center; padding: 40px; color: var(--purple); font-weight: bold; }
     </style>
 </head>
 <body>
-<header><h1>CuddleMonster</h1><nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
-<section class="hero"><h2>Weird-looking. Warm-hearted.</h2><p>These funny-ugly monsters will ruin your life and warm your heart.</p></section>
-<div class="container" id="shop"><div class="product-grid">
-    <div class="product-card"><img src="https://sc02.alicdn.com/kf/A092eacc4ce1d4362b29c657e1ada6165C.png" class="product-image"><div class="product-info"><h3>Grumble</h3><div class="product-tag">Hobby: Stealing snacks</div><p>A lumpy green monster with one giant eye. Mischievous but huggable.</p><div class="product-price">$24.99</div></div><button class="add-to-cart" onclick="alert('Added to cart!')">Add to Cart</button></div>
-    <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ab1b61ebbc6994670b54bac30f0cb0027w.png" class="product-image"><div class="product-info"><h3>Snorey</h3><div class="product-tag">Status: Energy saving mode</div><p>A sleepy blue blob with a long tongue. Great at moral support.</p><div class="product-price">$29.99</div></div><button class="add-to-cart" onclick="alert('Added to cart!')">Add to Cart</button></div>
-    <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ad6c260df56ee4d2f904fb70c305d4a16K.png" class="product-image"><div class="product-info"><h3>Toothless Tim</h3><div class="product-tag">Personality: Sensitive crier</div><p>Tim has one tooth and a lot of feelings. Very soft-hearted.</p><div class="product-price">$19.99</div></div><button class="add-to-cart" onclick="alert('Added to cart!')">Add to Cart</button></div>
-</div>
-<section class="about-us" id="about"><h2>Why Ugly-Cute?</h2><p>Because perfection is boring! Our monsters are designed to be quirky and comforting.</p></section>
-<section class="contact-form" id="contact"><h2>Adopt a Monster</h2><form onsubmit="event.preventDefault(); alert('Message sent to the monsters!'); this.reset();"><input type="text" placeholder="Your Name" required><input type="email" placeholder="Your Email" required><textarea rows="5" placeholder="Which monster is calling you?" required></textarea><button type="submit">Send Message</button></form></section>
-</div>
-<footer>&copy; 2026 CuddleMonster Co. | Stay Weird.</footer>
+    <header><h1>CuddleMonster</h1><nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+    <section class="hero"><h2>Weird-looking. Warm-hearted.</h2><p>These funny-ugly monsters will ruin your life and warm your heart.</p></section>
+    <div class="container" id="shop"><div class="product-grid">
+        <div class="product-card"><img src="https://sc02.alicdn.com/kf/A092eacc4ce1d4362b29c657e1ada6165C.png" class="product-image"><div class="product-info"><h3>Grumble</h3><div class="product-tag">Hobby: Stealing snacks</div><p>A lumpy green monster with one giant eye. Mischievous but huggable.</p><div class="product-price">$24.99</div></div><button class="add-to-cart" onclick="alert('Success! Grumble is in your cart.')">Add to Cart</button></div>
+        <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ab1b61ebbc6994670b54bac30f0cb0027w.png" class="product-image"><div class="product-info"><h3>Snorey</h3><div class="product-tag">Status: Energy saving mode</div><p>A sleepy blue blob with a long tongue. Great at moral support.</p><div class="product-price">$29.99</div></div><button class="add-to-cart" onclick="alert('Success! Snorey is in your cart.')">Add to Cart</button></div>
+        <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ad6c260df56ee4d2f904fb70c305d4a16K.png" class="product-image"><div class="product-info"><h3>Toothless Tim</h3><div class="product-tag">Personality: Sensitive crier</div><p>Tim has one tooth and a lot of feelings. Very soft-hearted.</p><div class="product-price">$19.99</div></div><button class="add-to-cart" onclick="alert('Success! Toothless Tim is in your cart.')">Add to Cart</button></div>
+        <div class="product-card"><img src="https://sc02.alicdn.com/kf/A433e9af40c8b4e999019c8e6e3c274b7q.png" class="product-image"><div class="product-info"><h3>Wobble</h3><div class="product-tag">Expert: Cable tangling</div><p>A purple chaos-maker with eight arms. He's here to party.</p><div class="product-price">$34.99</div></div><button class="add-to-cart" onclick="alert('Success! Wobble is in your cart.')">Add to Cart</button></div>
+        <div class="product-card"><img src="https://sc02.alicdn.com/kf/Ae37a54c6126d4e35907b3eb297f10438N.png" class="product-image"><div class="product-info"><h3>Binky</h3><div class="product-tag">Dream: Learning to fly</div><p>Yellow monster with tiny wings and a massive underbite.</p><div class="product-price">$27.99</div></div><button class="add-to-cart" onclick="alert('Success! Binky is in your cart.')">Add to Cart</button></div>
+        <div class="product-card"><img src="https://sc02.alicdn.com/kf/A341ce73719344042b3e06a2693ff95a8U.png" class="product-image"><div class="product-info"><h3>Patchy</h3><div class="product-tag">Collector: Coins and buttons</div><p>Pink stitched-up monster with button eyes. Pure chaos.</p><div class="product-price">$39.99</div></div><button class="add-to-cart" onclick="alert('Success! Patchy is in your cart.')">Add to Cart</button></div>
+    </div>
+    <section class="about-us" id="about"><h2>Why Ugly-Cute?</h2><p>Because perfection is boring! At CuddleMonster, we believe that the weirdest features are the most lovable. Our monsters are designed to be quirky, slightly unsettling, and deeply comforting.</p></section>
+    <section class="contact-form" id="contact">
+        <h2>Adopt a Monster (Overseas Inquiry)</h2>
+        <!-- 这里是带询盘功能的表单 -->
+        <form action="https://formsubmit.co/18860907802@163.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://mono377.github.io/cuddlemonster/">
+            <input type="text" name="name" placeholder="Customer Name" required>
+            <input type="email" name="email" placeholder="Customer Email" required>
+            <textarea name="message" rows="5" placeholder="Your inquiry about our monsters..." required></textarea>
+            <button type="submit">Submit Inquiry</button>
+        </form>
+    </section>
+    </div>
+    <footer>&copy; 2026 CuddleMonster Co. | Weird-looking. Warm-hearted.</footer>
 </body>
 </html>
